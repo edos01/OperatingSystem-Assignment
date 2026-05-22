@@ -1,0 +1,8 @@
+# EduOS-dekhani python dependencies
+# Note: The simulation is designed with a zero-dependency fallback 
+# utilizing Python's built-in standard libraries (http.server).
+# You can run it out-of-the-box on a clean Python installation!
+
+# Optional packages for data analysis/graphs (optional)
+pandas>=1.3.0
+matplotlib>=3.4.0

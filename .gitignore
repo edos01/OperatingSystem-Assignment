@@ -1,0 +1,18 @@
+# C compilation artifacts
+*.o
+*.out
+eduos
+*.exe
+
+# Python environment and caches
+__pycache__/
+*.pyc
+venv/
+.env
+
+# OS-specific files
+.DS_Store
+
+# Dynamic data files generated during simulation
+pcb_snapshot.json
+simulation_report.json
